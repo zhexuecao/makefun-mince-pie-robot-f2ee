@@ -1,3 +1,5 @@
+"""Write the robot's mince-pie excuse to the entry file."""
+
 import os
 
 LINE = (
